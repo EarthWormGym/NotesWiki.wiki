@@ -12,3 +12,8 @@ enter GitHub login
 
 for use of ssh
 git remote add origin HTTPS address
+
+git log
+git reflog
+get checkout
+git merge
