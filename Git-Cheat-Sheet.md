@@ -17,3 +17,4 @@
 * git reflog
 * git checkout
 * git merge
+* example: git fetch origin master --allow-unrelated-histories
