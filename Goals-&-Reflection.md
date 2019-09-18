@@ -1,6 +1,6 @@
 
 ***
-                                           **WEEK 1**              
+                                           WEEK 1             
 ***
 
 **Day 1- Intro**
@@ -48,7 +48,7 @@ Day 7
 **Reflection**:
 
 ***
-                                               **WEEK 2**
+                                               WEEK 2
 ***
 
 Day 8
