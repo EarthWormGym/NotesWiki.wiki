@@ -48,7 +48,7 @@ Day 7
 **Reflection**:
 
 ***
-                                               WEEK 2
+                                             WEEK 2
 ***
 
 Day 8
