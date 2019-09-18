@@ -13,3 +13,6 @@ Day 3
 **Goal**: Become quick and more efficient at using git to be able to contribute more effectively when working with a pair remotely and consolidate learnt command line knowledge from yesterdays exercise.
 
 **Reflection**:
+
+***
+Day 4
