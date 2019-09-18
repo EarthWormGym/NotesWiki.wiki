@@ -15,5 +15,5 @@
 
 * git log
 * git reflog
-* get checkout
+* git checkout
 * git merge
