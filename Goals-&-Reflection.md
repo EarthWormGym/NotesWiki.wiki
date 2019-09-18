@@ -1,3 +1,8 @@
+
+***
+                                           **WEEK 1**              
+***
+
 **Day 1- Intro**
 
 ***
@@ -16,3 +21,40 @@ Day 3
 
 ***
 Day 4
+
+**Goal**: 
+
+**Reflection**:
+
+***
+Day 5
+
+**Goal**: 
+
+**Reflection**:
+
+***
+Day 6
+
+**Goal**: 
+
+**Reflection**:
+
+***
+Day 7
+
+**Goal**: 
+
+**Reflection**:
+
+***
+                                               **WEEK 2**
+***
+
+Day 8
+
+**Goal**: 
+
+**Reflection**:
+
+***
