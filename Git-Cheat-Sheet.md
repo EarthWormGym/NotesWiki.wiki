@@ -1,5 +1,5 @@
 * git config --global <user.name> "STRING"
-* git status #shows where your files currently are in the 
+* git status #shows what files have been added to the staging branch and the ones that haven't 
 
 * git clone <HTTPS address>*
 * git cd <name of remote repo + / >
