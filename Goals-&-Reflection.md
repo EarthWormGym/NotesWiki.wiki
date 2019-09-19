@@ -17,12 +17,12 @@ Day 3
  
 **Goal**: Become quick and more efficient at using git to be able to contribute more effectively when working with a pair remotely and consolidate learnt command line knowledge from yesterdays exercise.
 
-**Reflection**:
+**Reflection**: I feel that I managed to achieve everything that I wanted from my day 3 goal, spending some of the morning self study period and researching some more into the command line I was finally able to overcome a bug that was blocking me from using git. After fixing this issue I am now fully comfortable with using git add, commit, push and pull which I wasn't just a few days ago. Using my current knowledge of the command line and git I was able to work effectively in a pair to remotely contribute to a shared repo during the exercise therefore achieving what I wanted out of day 3. one area that could have improved slightly was some confusion with the exercise in task 8 when we came to the more complex mix of loops and arrays potentially something to look into further.
 
 ***
 Day 4
 
-**Goal**: 
+**Goal**: At the end of today I wish to have completed the exercise in my pair through further effective use of git and zoom driving and navigating remote methodology. I also wish to become more confident and gather more knowledge on the more complicated concepts of ruby could concolidate this with more note taking.
 
 **Reflection**:
 
