@@ -4,10 +4,10 @@ General cheat sheet
 
 operators
 
-== #equal to
-!= #not equal to
->= #greater than or equal to
-<= #lesser than or equal to
+```== #equal to```
+```!= #not equal to```
+```>= #greater than or equal to```
+```<= #lesser than or equal to```
 
 logical operators
 if x = 4 && y = 12 #if something and something are true then execute
