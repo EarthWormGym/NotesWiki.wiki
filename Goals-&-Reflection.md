@@ -24,7 +24,7 @@ Day 4
 
 **Goal**: At the end of today I wish to have completed the exercise in my pair through further effective use of git and zoom driving and navigating remote methodology. I also wish to become more confident and gather more knowledge on the more complicated concepts of ruby could concolidate this with more note taking.
 
-**Reflection**:
+**Reflection**: I my main focus was using the knowledge I have already gained to complete the student directory task. How I felt yesterday went was that I was able to continue using git and zoom to pair program effectively, I also feel that I am already becoming more confident with ruby and I'm happy with the direction I am progressing within the language. In terms of completing the task I was able to reach the final extension tasks with my second pair. improvements I could make would be to complete these extension tasks and note taking which unfortunately I didn't achieve. Am now fully confident using the fundamentals of git.
 
 ***
 Day 5
