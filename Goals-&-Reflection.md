@@ -31,24 +31,26 @@ Day 5
 
 **Goal**: Continue to use learnt de-bugging methodology such as gaining site using print statements etc... also look more at mastery quizzes to advance my fluidity of ruby.
 
-**Reflection**:
+**Reflection**: Used new knowledge of de-bugging during the exercises today which helped when working as a team with my fellow apprentices for us to narrow down the issues we were having in completing certain kata's etc... however I did get slightly stuck one the mastery quizzes again today so am still behind the group on my progression through them. This is nothing major but in the coming few days I would really like to work on this point as it will really help my progression in becoming more fluent with ruby.
 
 ***
+                                             WEEK 2
+***
+
 Day 6
 
-**Goal**: 
+**Goal**: Try to really work through the mastery quizzes hopefully finishing up to at minimum 7 before lunch thus giving me enough Time the following day to complete the chapter. Also another goal that would work well in conjunction with this one would be to use the slack channel more when stuck on an issue for too long.
 
 **Reflection**:
 
 ***
+
 Day 7
 
 **Goal**: 
 
 **Reflection**:
 
-***
-                                             WEEK 2
 ***
 
 Day 8
