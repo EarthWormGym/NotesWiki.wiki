@@ -41,13 +41,13 @@ Day 6
 
 **Goal**: Try to really work through the mastery quizzes hopefully finishing up to at minimum 7 before lunch thus giving me enough Time the following day to complete the chapter. Also another goal that would work well in conjunction with this one would be to use the slack channel more when stuck on an issue for too long.
 
-**Reflection**:
+**Reflection**: I was able to work through a lot of quizzes yesterday and feel that I am working to becoming fluent with ruby at a solid pace, unfortunately however I was not able to reach chapter 7 as I was hoping, I got stuck a few times and it took me a while to regroup and fix the issues I was having even deleting a whole task at one point to re write it, but this actually allowed me to look more deeply at the mistakes I was making and overcomplicating things until I then through re writing I was able to produce more concise and efficient code. Also I feel I used my cohort effectively working with others to come up with fixes to the issues I had. some empirical evidence I would say I gathered would be the having the completed mastery quiz files and having pushed and submitted them to GitHub. Then for physical me and Adam Forrest who is based in my office with me are constantly looking at each others code and helping one an other to solve issues and confirm if we have used efficient code.
 
 ***
 
 Day 7
 
-**Goal**: 
+**Goal**: Try get even further with the mastery quizzes and look more into learning about object oriented programming. Also do some more practise of Test driven development as it is a key skill.
 
 **Reflection**:
 
