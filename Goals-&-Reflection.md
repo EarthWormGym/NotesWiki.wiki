@@ -53,7 +53,10 @@ Day 7
 
 ***
 
-**Overall self reflection since I began **: I feel that since the beginning of the course I have already proven to myself that I am more capable of learning code at a fast pace than I previously anticipated, I feel I have become very confident with using git/github and the command line to navigate code and contribute to repos etc... things that I didn't really have much experience with before starting this training. I also feel that I have already become better at working in a team/ cohort through me and the other apprentices using our slack channel and zoom etc to assist each other with problems in our code whenever we encounter one. This also relating to paired programming which I also feel that I have become more aware and confident at doing and applying the correct and most effective methodologies.
+***
+**Overall self reflection since I began**: I feel that since the beginning of the course I have already proven to myself that I am more capable of learning code at a fast pace than I previously anticipated, I feel I have become very confident with using git/github and the command line to navigate code and contribute to repos etc... things that I didn't really have much experience with before starting this training. I also feel that I have already become better at working in a team/ cohort through me and the other apprentices using our slack channel and zoom etc to assist each other with problems in our code whenever we encounter one. This also relating to paired programming which I also feel that I have become more aware and confident at doing and applying the correct and most effective methodologies.
+***
+
 
 ***
 
