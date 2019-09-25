@@ -9,4 +9,4 @@
 * **.split("A")** we can pass it an argument to split at specific points that we want ###using "" you could for example split a string into an array containing all of the characters of a string as their own objects
 * **array.length** returns how many elements/ objects are within the array
 * **my_array.each do |element|** just as an example, essentially the pipes store an element from the array and in this case with the **each do** concept we are using then as it steps through the program the elements will be stored in the pipes
-* **each, select, map, times, tr**  All useful (lookup)
+* **each, select, map, times, tr(useful for shift cyphers)**  All useful (lookup)
