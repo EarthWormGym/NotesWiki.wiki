@@ -49,13 +49,17 @@ Day 7
 
 **Goal**: Try get even further with the mastery quizzes and look more into learning about object oriented programming. Also do some more practise of Test driven development as it is a key skill.
 
-**Reflection**:
+**Reflection**: Yesterday I feel went quite well, I am feeling more and more confident with coding in ruby everyday, but i do feel i could've been slightly more productive yesterday and worked through a few more quizzes than I did. Although I did manage to acquire some empirical evidence of my work through the completion of multiple mastery quizzes I did get stuck on one exercise for quite a while and could've used my cohort more effectively to perhaps dig myself out of the issue. However I do feel that I learnt more about Test driven development through the workshop and also have began to look at and soak up some more information about OOP(object oriented programming).
+
+***
+
+**Overall self reflection since I began **: I feel that since the beginning of the course I have already proven to myself that I am more capable of learning code at a fast pace than I previously anticipated, I feel I have become very confident with using git/github and the command line to navigate code and contribute to repos etc... things that I didn't really have much experience with before starting this training. I also feel that I have already become better at working in a team/ cohort through me and the other apprentices using our slack channel and zoom etc to assist each other with problems in our code whenever we encounter one. This also relating to paired programming which I also feel that I have become more aware and confident at doing and applying the correct and most effective methodologies.
 
 ***
 
 Day 8
 
-**Goal**: 
+**Goal**: Really wrap my head around how to use arrays syntax together to create more complex programs and also get to grips more with the concepts of TDD & OOP.
 
 **Reflection**:
 
