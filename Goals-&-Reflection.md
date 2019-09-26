@@ -64,6 +64,16 @@ Day 8
 
 **Goal**: Really wrap my head around how to use arrays syntax together to create more complex programs and also get to grips more with the concepts of TDD & OOP.
 
+**Reflection**: Through help from Adam F (not just giving me the answers) I was able to work through my arrays during the chapter 9 black jack task, This really helped me having someone I could ask questions to and use the rubber duck concept of describing how the code was working to consolidate it in my own head and work through the problem logically. This made me feel much more comfortable using arrays, nested arrays etc... some empirical evidence of this step forward would be my completion of the Wednesday challenge tasks and then using this new found knowledge to then complete chapter 7 part 2 of the mastery quizzes which I had been stuck on due to my limited knowledge of complex array concepts. I also learnt some more about OOP during the chapter 9 part 2 but Im still not feeling very confident with writing my own tests and some ideas within classes are still quite confusing to me.
+
+***
+
+Day 9
+
+**Goal**: continue to work on becoming more comfortable with OOP & TDD and continue to use the cohort and my peers to help me and ask questions to when I get stuck on something for an extended period of time.
+
 **Reflection**:
 
+***
+                                                WEEK 3
 ***
