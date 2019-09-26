@@ -6,3 +6,5 @@
 * attr_writer - adding to an instance variable
 * attr_accessor - both
 * Use the 3 A's Arrange, Act, Assert
+* .to_not .not_to
+* https://relishapp.com/rspec/rspec-expectations/v/3-8/docs/built-in-matchers/equality-matchers
