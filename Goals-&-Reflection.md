@@ -75,5 +75,5 @@ Day 9
 **Reflection**:
 
 ***
-                                              WEEK 3
+                                            WEEK 3
 ***
