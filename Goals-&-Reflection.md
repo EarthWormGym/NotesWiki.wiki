@@ -34,7 +34,7 @@ Day 5
 **Reflection**: Used new knowledge of de-bugging during the exercises today which helped when working as a team with my fellow apprentices for us to narrow down the issues we were having in completing certain kata's etc... however I did get slightly stuck one the mastery quizzes again today so am still behind the group on my progression through them. This is nothing major but in the coming few days I would really like to work on this point as it will really help my progression in becoming more fluent with ruby.
 
 ***
-                                             WEEK 2
+                                            WEEK 2
 ***
 
 Day 6
@@ -75,5 +75,5 @@ Day 9
 **Reflection**:
 
 ***
-                                                WEEK 3
+                                              WEEK 3
 ***
