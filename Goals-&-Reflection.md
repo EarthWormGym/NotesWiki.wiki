@@ -72,6 +72,14 @@ Day 9
 
 **Goal**: continue to work on becoming more comfortable with OOP & TDD and continue to use the cohort and my peers to help me and ask questions to when I get stuck on something for an extended period of time.
 
+**Reflection**: I feel as though I successfully used the cohort yesterday when stuck on problems in the paired programming task we, sent messages to the group and to individuals that gave us some good pointers allowing us to progress further in the task. However I do feel that I still don't fully understand the workings of OOP and TDD therefore this is something that I would like to touch on during my self driven study.
+
+***
+
+Day 10
+
+**Goal**: Ask lots of questions to my new pair programming partner during the continuation of the Boris bikes exercise to try and fully grasp the concepts used in my head and to continue research of this topic during on coming self lead study periods.
+
 **Reflection**:
 
 ***
