@@ -78,10 +78,53 @@ Day 9
 
 Day 10
 
-**Goal**: Ask lots of questions to my new pair programming partner during the continuation of the Boris bikes exercise to try and fully grasp the concepts used in my head and to continue research of this topic during on coming self lead study periods.
+**Goal**: Ask lots of questions to my new pair programming partner during the continuation of the Boris bikes exercise to try and further grasp the concepts used in TDD and to continue research of this topic during on coming self lead study periods.
 
-**Reflection**:
+**Reflection**: I feel through further work in my pair I was able to break down and figure out some issues I had got stuck on the previous day therefore helping me understand TDD a little more, however using Classes and Tests etc is all still quite new to me so I would say I'm certainly not comfortable using all the syntax just yet. During my time in my pair I tried to ask lots of questions as planned which also helped us work through issues logically and we gathered some evidence of our progress by completing around 5 more exercises in the task from out previous time working on the topic.
 
 ***
                                             WEEK 3
 ***
+
+Day 11
+
+**Goal**: Look more specifically at OOP today, watching a few video resources perhaps to better wrap my head around the inner workings of Ruby & OOP. By doing this I feel that TDD will begin to make more sense naturally as I know exactly what is happening and being effected on the actual working code end.
+
+**Reflection**: 
+
+***
+
+Day 12
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 13
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 14
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 15
+
+**Goal**: 
+
+**Reflection**:
+
+***
+                                            WEEK 4
+***
+
