@@ -90,7 +90,7 @@ Day 11
 
 **Goal**: Look more specifically at OOP today, watching a few video resources perhaps to better wrap my head around the inner workings of Ruby & OOP. By doing this I feel that TDD will begin to make more sense naturally as I know exactly what is happening and being effected on the actual working code end.
 
-**Reflection**: 
+**Reflection**: Struggling slightly with the Borris bikes task at the moment as I move into the really complex parts of Test driving and classes 
 
 ***
 
