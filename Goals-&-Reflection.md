@@ -90,13 +90,13 @@ Day 11
 
 **Goal**: Look more specifically at OOP today, watching a few video resources perhaps to better wrap my head around the inner workings of Ruby & OOP. By doing this I feel that TDD will begin to make more sense naturally as I know exactly what is happening and being effected on the actual working code end.
 
-**Reflection**: Struggling slightly with the Borris bikes task at the moment as I move into the really complex parts of Test driving and classes 
+**Reflection**: Struggling slightly with the Borris bikes task at the moment as I move into the more complex parts of Test driving and classes, still managing to complete the tasks but with lots of help from the walkthrough and other apprentices help. Asking for assistance when stuck is no bad thing but it feels de moralising when I cant work something out myself. However on a good note I feel that the way me and my pair worked together using driving and navigating worked very well and still allowed us to complete quite a few steps on the exercise that also being our evidence for the days work.
 
 ***
 
 Day 12
 
-**Goal**: 
+**Goal**: Look more into using the baby steps technique when creating tests and then code for that test, try to not overcomplicate things and work through them at a steady and logical pace taking on things in digestible bites.
 
 **Reflection**:
 
