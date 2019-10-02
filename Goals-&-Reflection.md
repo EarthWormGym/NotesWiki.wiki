@@ -98,13 +98,13 @@ Day 12
 
 **Goal**: Look more into using the baby steps technique when creating tests and then code for that test, try to not overcomplicate things and work through them at a steady and logical pace taking on things in digestible bites.
 
-**Reflection**:
+**Reflection**: I felt that yesterday was very successful during the paired programming time me and my partner worked together driving and navigating and worked through the errors we were both having in a very logical way and tackled things from the ground up so solved each small issue we had until we successfully passed our tests. We made good progress and gathered some good empirical data on our shared remote repo making it to task 21 of 22.
 
 ***
 
 Day 13
 
-**Goal**: 
+**Goal**: consolidate my knowledge of TDD and OOP basics and syntax during the final few tasks of the Borris bikes exercise, continue asking lots of questions in my pair when I don't understand something. Maybe use a few more video resources to fully understand how the programs that I am writing are working as videos have been very helpful so far.
 
 **Reflection**:
 
