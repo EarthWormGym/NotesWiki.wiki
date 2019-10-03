@@ -104,15 +104,15 @@ Day 12
 
 Day 13
 
-**Goal**: consolidate my knowledge of TDD and OOP basics and syntax during the final few tasks of the Borris bikes exercise, continue asking lots of questions in my pair when I don't understand something. Maybe use a few more video resources to fully understand how the programs that I am writing are working as videos have been very helpful so far.
+**Goal**: consolidate my knowledge of TDD and OOP basics and syntax during the final few tasks of the Borris bikes exercise, continue asking lots of questions in my pair when I don't understand something. Maybe use a few more video resources to fully understand how the programs & tests that I am writing are working as videos have been very helpful so far.
 
-**Reflection**:
+**Reflection**: During my self study I feel I was able to continue furthering my knowledge of TDD through a few more example videos created by mentors/ coaches. I feel that I am beginning to get more to grips with how to use testing and its uses, also writing the syntax and using loops within tests for arrays etc. I think that The paired programming went very well we spent most of the day on completing the long task of challenge 21, but as my partner had already completed it he was able to coach me through completing the task but in a way in which I was learning and being challenged.
 
 ***
 
 Day 14
 
-**Goal**: 
+**Goal**: Complete task 22 confidently with the new knowledge I have gained and perhaps do some more ruby coding during self study to keep the syntax fresh in my mind.
 
 **Reflection**:
 
