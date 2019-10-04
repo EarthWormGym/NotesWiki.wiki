@@ -114,13 +114,13 @@ Day 14
 
 **Goal**: Complete task 22 confidently with the new knowledge I have gained and perhaps do some more ruby coding during self study to keep the syntax fresh in my mind.
 
-**Reflection**:
+**Reflection**: Successfully began some extra ruby coding during my self study period however me and pair partner did struggle in completing the 22nd task, we attempted to break the task down to understand it in easy to digest steps but it just wasn't sinking in. However through a quick session from one of the coaches with all the other apprentices I now feel as though I understand the use of modules better.
 
 ***
 
 Day 15
 
-**Goal**: 
+**Goal**: I wish to continue using good TDD practises, the red green refactor loop etc. to effcientely and effectively complete today solo challenge.
 
 **Reflection**:
 
