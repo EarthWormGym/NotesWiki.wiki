@@ -120,11 +120,51 @@ Day 14
 
 Day 15
 
-**Goal**: I wish to continue using good TDD practises, the red green refactor loop etc. to effcientely and effectively complete today solo challenge.
+**Goal**: I wish to continue using good TDD practises, the red green refactor loop etc. to efficiently and effectively complete today solo challenge.
+
+**Reflection**: I feel yesterday went well and consolidated my knowledge of using tests to help me write working code. However I did get stuck during the solo challenge and had to ask the cohort for some help therefore was not able to complete the whole task on my own. Although using the cohort is a useful tool and helps with being stuck or learning I don't want to become dependant on the help of others to complete a task as want to be able to contribute and stand my own.
+
+***
+                                            WEEK 4
+***
+
+Day 16
+
+**Goal**: 
 
 **Reflection**:
 
 ***
-                                            WEEK 4
+
+Day 17
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 18
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 19
+
+**Goal**:
+
+**Reflection**:
+
+***
+
+Day 20
+
+**Goal**:
+
+**Reflection**:
+
 ***
 
