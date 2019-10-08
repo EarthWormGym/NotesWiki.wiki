@@ -130,15 +130,15 @@ Day 15
 
 Day 16
 
-**Goal**: 
+**Goal**: Take on board new module 4 knowledge and consolidate last weeks knowledge of TDD and OOP to complete a good chunk of the new oyster card task.
 
-**Reflection**:
+**Reflection**: Beginning to understand the more meta concepts of OOP from the introduction provided by the coaches and I have been trying to implement more encapsulation than perhaps I was using before. Also I feel that the Oyster card challenge went really well with my partner, we managed to get well over half of the tasks done and are hoping to complete the task tomorrow dependant on how difficult the tasks scale to towards the end of the exercise.
 
 ***
 
 Day 17
 
-**Goal**: 
+**Goal**: Continue using good practise Test driven development but try and push to use of encapsulation and grouping more in my pair.
 
 **Reflection**:
 
@@ -167,4 +167,3 @@ Day 20
 **Reflection**:
 
 ***
-
