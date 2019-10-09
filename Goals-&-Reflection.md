@@ -140,13 +140,13 @@ Day 17
 
 **Goal**: Continue using good practise Test driven development but try and push to use of encapsulation and grouping more in my pair.
 
-**Reflection**:
+**Reflection**: Really enjoyed pairing with Luke jones today we used driving and navigating techniques with a timer, something that I hadn't really done previously, every 30 mins we would switch and this created a good flow making sure neither of us got too tired at any point and also allowed time for both of us to code and rubber-duck to help consolidate our learning etc. We also go very far with the oyster-card exercise reaching up until task 15 of 16 showing evidence of our successful coding and paired programming usage.
 
 ***
 
 Day 18
 
-**Goal**: 
+**Goal**: My goal for today is to continue using good paired programming practices to try and finish off the oyster card challenge.
 
 **Reflection**:
 
