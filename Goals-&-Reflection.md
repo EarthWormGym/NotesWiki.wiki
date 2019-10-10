@@ -148,13 +148,13 @@ Day 18
 
 **Goal**: My goal for today is to continue using good paired programming practices to try and finish off the oyster card challenge.
 
-**Reflection**:
+**Reflection**: I feel yesterday went well, I had a touch in with one of the coaches as one of my old exercises being the previous Friday challenge was not quite fully functional and didn't present my knowledge or progress using the TDD programming style. I found this call very useful for me laying out what it was that I was currently struggling with and what it was that during the challenge may have slipped me up. I then took this feedback on board and using some comments left on my pull request I was able to effectively target the weak spots in my code, fix them and then refactor the whole thing as much as I possibly could. Eventually creating a working and clean looking program and code. In terms of the afternoon I feel it went alright I started from an earlier exercise as that was the one my partner was on but this was no bad thing as I needed to consolidate some of the things I learnt working with my previous pair as he was slightly more advanced in his knowledge than I was. Unfortunately we were not able to complete the challenge so we shall spend today trying to finish it off if possible.
 
 ***
 
 Day 19
 
-**Goal**:
+**Goal**: Attempt to finish off weekly challenge with my partner, continue with morning exercises to further consolidate my TDD knowledge and best practises.
 
 **Reflection**:
 
