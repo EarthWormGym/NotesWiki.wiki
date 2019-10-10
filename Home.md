@@ -1,1 +1,8 @@
-*  Welcome to the NotesWiki wiki!
+
+***
+
+
+`**# Welcome to my notes wiki used mainly for my makers academy training!**`
+
+
+***
