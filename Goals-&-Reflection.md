@@ -156,13 +156,13 @@ Day 19
 
 **Goal**: Attempt to finish off weekly challenge with my partner, continue with morning exercises to further consolidate my TDD knowledge and best practises.
 
-**Reflection**:
+**Reflection**: Almost finished the weekly challenge on Thursday but not quite, however I do feel as though during the process of completing the task I have gained a lot more knowledge of TDD and using the best practise loop to keep me code functional and clean.
 
 ***
 
 Day 20
 
-**Goal**:
+**Goal**: Complete the Friday challenge without assistance from the cohort to try and improve my own personal development and knowledge not just purely looking at working in a pair better.
 
 **Reflection**:
 
