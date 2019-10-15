@@ -164,7 +164,56 @@ Day 20
 
 **Goal**: Complete the Friday challenge without assistance from the cohort to try and improve my own personal development and knowledge not just purely looking at working in a pair better.
 
+**Reflection**: unfortunately I was not able to complete the challenge but I found working completely alone did help me to learn slightly more effectively in terms of personal knowledge as I had to figure out and problem solve everything myself.
+
+***
+                                                   WEEK 5
+***
+
+Day 21
+
+**Goal**: Begin to grasp how web apps and websites are created. Also begin using things like Sinatra and shotgun to speed up my development process.
+
+**Reflection**: Already enjoying this module a lot more than some of the previous ones as we are now delving into a new and more rewarding topic, creating a website always feels a lot more fun and enjoyable to do as there is more evidence and more sense of accomplishment when you code something and it appears on a webpage using pictures and formatting etc. Far more than having the output of your code being a few lines of blank looking text in the command line.
+
+***
+
+Day 22
+
+**Goal**: get stuck into the battle website exercise with my pair partner making sure to use all the tools that we have already learnt about to help with web development such as Sinatra, Capybara.
+
 **Reflection**:
 
 ***
 
+Day 23
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 24
+
+**Goal**: 
+
+**Reflection**:
+
+***
+
+Day 25
+
+**Goal**: 
+
+**Reflection**:
+
+***
+                                                   WEEK 6
+***
+
+Day 26
+
+**Goal**: 
+
+**Reflection**:
