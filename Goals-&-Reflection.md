@@ -167,7 +167,7 @@ Day 20
 **Reflection**: unfortunately I was not able to complete the challenge but I found working completely alone did help me to learn slightly more effectively in terms of personal knowledge as I had to figure out and problem solve everything myself.
 
 ***
-                                                   WEEK 5
+                                               WEEK 5
 ***
 
 Day 21
@@ -209,7 +209,7 @@ Day 25
 **Reflection**:
 
 ***
-                                                   WEEK 6
+                                              WEEK 6
 ***
 
 Day 26
