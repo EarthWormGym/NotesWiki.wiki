@@ -180,15 +180,15 @@ Day 21
 
 Day 22
 
-**Goal**: get stuck into the battle website exercise with my pair partner making sure to use all the tools that we have already learnt about to help with web development such as Sinatra, Capybara.
+**Goal**: get stuck into the battle website exercise with my pair partner making sure to use all the tools that we have already learnt about to help with web development such as Sinatra and Capybara.
 
-**Reflection**:
+**Reflection**: we begun on the battle game and managed to get a few exercises in, setting up capybara and Sinatra we were able to code and test our webpage/s as we went along, this was enjoyable seeing our progress in real time producing interactive objects and buttons on the site page that a user could really use to perform actions. Unfortunately we couldn't manage to get shotgun working, whenever we used it the webpage wouldn't load so if we did want to see a change we made then we had to manually close and reload the application which slowed us down, but we were still able to use it to make good progress.
 
 ***
 
 Day 23
 
-**Goal**: 
+**Goal**: continue progressing on the battle task with my new pair and use the self study time to make improvements to last weeks Friday challenge that I struggled with a bit.
 
 **Reflection**:
 
