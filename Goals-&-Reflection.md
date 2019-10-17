@@ -190,13 +190,13 @@ Day 23
 
 **Goal**: continue progressing on the battle task with my new pair and use the self study time to make improvements to last weeks Friday challenge that I struggled with a bit.
 
-**Reflection**:
+**Reflection**: I feel the debugging workshop was very useful as during the completion of the intro to web exercises me and the pairs I have been working in have encountered a lot of different errors that have seemed a little bit more cryptic than usual especially considering it is a new project. Therefore through this workshop I now feel I have developed on my approach to errors slightly and am thinking more about tightening the loop and getting vision etc. Also I feel the web exercise is going very well, I had a positive AHA moment yesterday where all the different files and their purposes etc suddenly clicked and the whole task made a lot more sense than it did previously.
 
 ***
 
 Day 24
 
-**Goal**: 
+**Goal**: To get as far as possible in the web exercise with my new pair, hopefully the new perspective on things may even help overcome some errors I may have encountered yesterday.
 
 **Reflection**:
 
