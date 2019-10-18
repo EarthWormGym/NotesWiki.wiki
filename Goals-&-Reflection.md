@@ -198,13 +198,13 @@ Day 24
 
 **Goal**: To get as far as possible in the web exercise with my new pair, hopefully the new perspective on things may even help overcome some errors I may have encountered yesterday.
 
-**Reflection**:
+**Reflection**: We voted to stay with out pairs from the previous day and I was quite happy about this even though i mentioned having a new pair would have allowed for a new perspective being with the same person allowed us to kick off right where we had left it the previous day without having to mess around with making new GitHub repos and cloning etc. This allowed us to quite efficiently get through a few more tasks
 
 ***
 
 Day 25
 
-**Goal**: 
+**Goal**: My goal today is to confidently finish the Friday challenge and not still be doing bits on it the next week.
 
 **Reflection**:
 
