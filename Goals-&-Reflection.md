@@ -206,7 +206,7 @@ Day 25
 
 **Goal**: My goal today is to confidently finish the Friday challenge and not still be doing bits on it the next week.
 
-**Reflection**:
+**Reflection**: I am happy to say that I was very successful in completing my Friday challenge this week and therefore my Friday goal, I feel as though I worked through the task at a steady pace and broke it down systematically. Referencing my previous tasks and info I gathered for the week on the web development topic I was able to keep myself on track and not lose focus of what I was trying to build.
 
 ***
                                               WEEK 6
@@ -214,6 +214,6 @@ Day 25
 
 Day 26
 
-**Goal**: 
+**Goal**: Use the peer review time to look over my work and get a second opinion on how I could possibly refactor my code or perhaps even how I modify my code and what I could add to reach the stretch task as well.
 
 **Reflection**:
