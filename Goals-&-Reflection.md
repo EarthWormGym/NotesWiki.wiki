@@ -214,6 +214,41 @@ Day 25
 
 Day 26
 
-**Goal**: Use the peer review time to look over my work and get a second opinion on how I could possibly refactor my code or perhaps even how I modify my code and what I could add to reach the stretch task as well.
+**Goal**: Use the peer review time to look over my work and get a second opinion on how I could possibly refactor my code or perhaps even how I modify my code and what I could add to reach the stretch task as well. Also start strong after the kick off conversing a lot with my pair partner (rubber ducking) to understand Databases and their uses within the program we are writing and perhaps how they may be useful within other programs.
 
-**Reflection**:
+**Reflection**: The peer review has really helped me view my code from a different perspective, I will use all the comments left on my Friday challenge work and make the necessary improvements to clean up my code and reach my goal of the stretch task.
+
+***
+
+Day 27
+
+**Goal**: Get to somewhere near the halfway point on the weekly database task, continue using rubber ducking principles, also use debugging methodologies once into the more code heavy steps of the exercise which I believe i will reach today.
+
+**Reflection**: 
+
+***
+
+Day 28
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 29
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 30
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+      
