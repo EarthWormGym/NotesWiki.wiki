@@ -1,1 +1,1 @@
-sidebar
+Doubles workshop - https://docs.google.com/document/d/1Egmy-zDb8VqbXn29Rc-C9KK5QpPW6RPBAj6KPF7ykuY/edit
