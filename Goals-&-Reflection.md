@@ -224,13 +224,13 @@ Day 27
 
 **Goal**: Get to somewhere near the halfway point on the weekly database task, continue using rubber ducking principles, also use debugging methodologies once into the more code heavy steps of the exercise which I believe i will reach today.
 
-**Reflection**: 
+**Reflection**: Me and my partner got through quite a significant amount of the exercises yesterday which sets me up nicely for working with my future partners as I already have well over half the steps completed and feel that I am grasping the topic well, finishing on creating a testing database I now am start to piece together how the cycle of using, testing and developing a software or application that uses databases would work.
 
 ***
 
 Day 28
 
-**Goal**: 
+**Goal**: continue to work on the exercise but don't get bogged down with trying to finish the whole exercise work through each step understanding and asking questions as much as possible.
 
 **Reflection**: 
 
