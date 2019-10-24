@@ -232,13 +232,13 @@ Day 28
 
 **Goal**: continue to work on the exercise but don't get bogged down with trying to finish the whole exercise work through each step understanding and asking questions as much as possible.
 
-**Reflection**: 
+**Reflection**: I feel that yesterday went quite well me and my partner worked through the steps slowly and logically using one and other as rubber ducks to learn effectively and tackle any errors from the smallest point possible as to not overwhelm ourselves.
 
 ***
 
 Day 29
 
-**Goal**: 
+**Goal**: Look back at my Friday challenge again and try to finish off some of the comments left on my pull request from last week. Also try to do some refactoring. In terms of the weekly challenge I don't think I will get close to finishing so my goal would be to simply continue working through it at a steady pace trying to learn as much as possible.
 
 **Reflection**: 
 
