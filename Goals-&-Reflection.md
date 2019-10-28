@@ -248,9 +248,7 @@ Day 30
 
 **Goal**: Work slowly through the Friday challenge and try to understand and rubber-duck as I go to consolidate the weeks learnt information.
 
-**Reflection**: Unfortunately I did not do very well at all on this challenge and feel that I certainly need to spend some more time on it or on the topic at least. I attempted to complete the challenge using the weekly paired programming exercise as reference but I ran into a lot of errors, using debugging I managed to narrow it down and tighten the loop but I ran out of time during the actual day therefore was unable to get all the way to green.
-***
-      
+**Reflection**: Unfortunately I did not do very well at all on this challenge and feel that I certainly need to spend some more time on it or on the topic at least. I attempted to complete the challenge using the weekly paired programming exercise as reference but I ran into a lot of errors, using debugging I managed to narrow it down and tighten the loop but I ran out of time during the actual day therefore was unable to get all the way to green.     
 
 ***
                                               WEEK 7
