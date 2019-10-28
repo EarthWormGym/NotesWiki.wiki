@@ -252,3 +252,24 @@ Day 30
 
 ***
       
+
+***
+                                              WEEK 7
+***
+
+***
+
+Day 31
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 32
+
+**Goal**: 
+
+**Reflection**: 
+
