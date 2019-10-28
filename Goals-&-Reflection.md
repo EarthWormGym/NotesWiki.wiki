@@ -240,16 +240,15 @@ Day 29
 
 **Goal**: Look back at my Friday challenge again and try to finish off some of the comments left on my pull request from last week. Also try to do some refactoring. In terms of the weekly challenge I don't think I will get close to finishing so my goal would be to simply continue working through it at a steady pace trying to learn as much as possible.
 
-**Reflection**: 
+**Reflection**: Completed everything I wanted to on the previous weeks Friday challenge and feel that it helped me get a better understanding of web development and using embedded ruby logic in erb code files. I also was able to do some refactoring on this exercise and practise some debugging when moving things around to better fit their intended purpose.
 
 ***
 
 Day 30
 
-**Goal**: 
+**Goal**: Work slowly through the Friday challenge and try to understand and rubber-duck as I go to consolidate the weeks learnt information.
 
-**Reflection**: 
-
+**Reflection**: Unfortunately I did not do very well at all on this challenge and feel that I certainly need to spend some more time on it or on the topic at least. I attempted to complete the challenge using the weekly paired programming exercise as reference but I ran into a lot of errors, using debugging I managed to narrow it down and tighten the loop but I ran out of time during the actual day therefore was unable to get all the way to green.
 ***
       
 
@@ -257,9 +256,15 @@ Day 30
                                               WEEK 7
 ***
 
+Day 31
+
+**Goal**: Starting fresh on javascript I want to take the concepts I have learnt while using ruby and implement them into JS, using best practises during all the tasks right from the beginning to get myself into good habits on this new language.
+
+**Reflection**: 
+
 ***
 
-Day 31
+Day 32
 
 **Goal**: 
 
@@ -267,7 +272,23 @@ Day 31
 
 ***
 
-Day 32
+Day 33
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 34
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 35
 
 **Goal**: 
 
