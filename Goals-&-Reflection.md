@@ -258,13 +258,13 @@ Day 31
 
 **Goal**: Starting fresh on javascript I want to take the concepts I have learnt while using ruby and implement them into JS, using best practises during all the tasks right from the beginning to get myself into good habits on this new language.
 
-**Reflection**: 
+**Reflection**: Already seem to be understanding javascript quite well I was able to work through quite a few of my challenges with my pair partner during the afternoon session and I plan on using the self study periods each day to smooth out anything more complicated that I didn't understand during the weekly challenge.
 
 ***
 
 Day 32
 
-**Goal**: 
+**Goal**: Me and my pair that I am also working with today plan to try and achieve at least part way or half way if possible through the thermostat challenge section of the weekly challenge.
 
 **Reflection**: 
 
