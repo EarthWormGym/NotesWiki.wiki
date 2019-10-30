@@ -12,3 +12,7 @@ data bases - CRUD
 **D**elete
 
 ***
+**Javascript jasmine (TDD) setup**
+https://github.com/EarthWormGym/course/blob/master/thermostat/setting_up_jasmine.md
+
+***
