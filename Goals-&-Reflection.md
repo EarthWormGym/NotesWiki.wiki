@@ -266,13 +266,13 @@ Day 32
 
 **Goal**: Me and my pair that I am also working with today plan to try and achieve at least part way or half way if possible through the thermostat challenge section of the weekly challenge.
 
-**Reflection**: 
+**Reflection**: Didn't get very far in this challenge as we got very confused with integrating TDD within our work and all our tests kept failing, we attempted using good debugging practises and gaining some vision on what our code was doing but unfortunately couldn't seem to tighten the loop enough and got caught in a rabbit hole on just few errors. As frustrating as this was I suppose we were going over the javascript syntax quite a lot trying to find the error therefore consolidating some of the new look of our code base over ruby and keywords.
 
 ***
 
 Day 33
 
-**Goal**: 
+**Goal**: complete the airport challenge solo during self study time and possibly work alone on the thermostat challenge if my pair is ahead, as much as I enjoy paired programming if my partner is far more ahead of me I wont understand what is happening and I don't want to pile uncertainty on top of more uncertainty. Therefore I feel maybe better today for me to progress as much as I can alone to better learn from the task myself.
 
 **Reflection**: 
 
