@@ -274,13 +274,13 @@ Day 33
 
 **Goal**: complete the airport challenge solo during self study time and possibly work alone on the thermostat challenge if my pair is ahead, as much as I enjoy paired programming if my partner is far more ahead of me I wont understand what is happening and I don't want to pile uncertainty on top of more uncertainty. Therefore I feel maybe better today for me to progress as much as I can alone to better learn from the task myself.
 
-**Reflection**: 
+**Reflection**: I did indeed talk to my pair partner and explained that me and my other partner didn't get very far at all the previous day and that I didn't want to start in the middle of an exercise, she kindly understood and so we worked separately but helped each other out on slack if we had any questions. However I do feel that working by myself did certainly help me with my progression, I was able to very quickly and efficiently complete the tasks and I am now coming up on the more interesting parts using more visual elements like CSS and HTML. 
 
 ***
 
 Day 34
 
-**Goal**: 
+**Goal**: Finish off the weekly challenge then possibly return to last weeks Friday challenge if I have any spare time as last weeks end of week exercise I really struggled with.
 
 **Reflection**: 
 
