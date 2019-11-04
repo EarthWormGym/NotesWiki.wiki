@@ -282,13 +282,56 @@ Day 34
 
 **Goal**: Finish off the weekly challenge then possibly return to last weeks Friday challenge if I have any spare time as last weeks end of week exercise I really struggled with.
 
-**Reflection**: 
+**Reflection**: I really enjoyed this weekly challenge and actually managed to get to the very end of it even though I had to work alone for the second two days of the week, I feel it was far more enjoyable completing this task as using CSS and JS I was able to have a far more visual representation of the work I was doing rather than simply a few lines on the command line.
 
 ***
 
 Day 35
 
+***
+Makers academy day
+***
+
+***
+                                          WEEK 8 (1st group project)
+***
+
+Day 36
+
 **Goal**: 
 
 **Reflection**: 
 
+***
+
+Day 37
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 38
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 39
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 40
+
+**Goal**: 
+
+**Reflection**: 
+
+***
