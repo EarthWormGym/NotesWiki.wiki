@@ -293,7 +293,7 @@ Makers academy day
 ***
 
 ***
-                                          WEEK 8 (1st group project)
+                                       WEEK 8 (1st group project)
 ***
 
 Day 36
