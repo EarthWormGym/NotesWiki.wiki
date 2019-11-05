@@ -298,15 +298,15 @@ Makers academy day
 
 Day 36
 
-**Goal**: 
+**Goal**: Get all files and setup done with team, use 3rd party software such as Trello etc to organise the tasks that require completion and to work out how we are going to split up the whole exercise into different part each team member can complete.
 
-**Reflection**: 
+**Reflection**: We began working as a team very well yesterday we did some driving and navigating style programming in the beginning to get the ball rolling and we split the team into two sub teams one working on the back end ruby and logic code while I was in the team working on the front end part of the code such as HTML, CSS and Javascript.
 
 ***
 
 Day 37
 
-**Goal**: 
+**Goal**: Work solo on part of the exercise and push my contributing to my sub teams branch for review to then hopefully be pushed finally into the main branch.
 
 **Reflection**: 
 
