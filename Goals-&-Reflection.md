@@ -308,27 +308,69 @@ Day 37
 
 **Goal**: Work solo on part of the exercise and push my contributing to my sub teams branch for review to then hopefully be pushed finally into the main branch.
 
-**Reflection**: 
+**Reflection**: Created the CSS and some of the HTML on my own and contributed it to the main project, then continued to help the others with errors and functionality on the JS side of things. We even came together to fix our ruby logic as a team.
 
 ***
 
 Day 38
 
-**Goal**: 
+**Goal**: finish off the project, polish of and clean up tests and the styling of the project, once all functionality is implemented correctly, continue using standups during the day to better track progress and distribute workload between the group members.
 
-**Reflection**: 
+**Reflection**: I was very proud and satisfied with how our program/ website ended up, it looked quite professional and slick with all the base functionality required for the site to fulfill all the user stories we had created for the project.
 
 ***
 
 Day 39
 
+**Goal**: Use self study time to continue looking at JS, perhaps look back on previous ruby tasks and try to recreate them in JS.
+
+**Reflection**: used the time quite well looked at a few exercises on fundimentals of JS to keep it fresh in my mind. Then completed some exercises. 
+
+***
+
+Day 40
+
+**Goal**: complete the airport challenge in Javascript, perhaps with the help of the walkthrough for some of it as I am still not yet fully confident writing JS for the more complex programs/ exercises.
+
+**Reflection**: I got to the end of the task with a working program and all passing tests, relied a lot on the walkthrough though so would prefer next time to try it just using my knowledge and some google searches when uncertain.
+
+***
+                                                WEEK 9
+***
+
+Day 41
+
+**Goal**: Use methodologies we came up with for learning a new language during the first week of javascript and apply them to the new language we will be learning this week being Java.
+
+**Reflection**: 
+
+***
+
+Day 42
+
 **Goal**: 
 
 **Reflection**: 
 
 ***
 
-Day 40
+Day 43
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 44
+
+**Goal**: 
+
+**Reflection**: 
+
+***
+
+Day 45
 
 **Goal**: 
 
